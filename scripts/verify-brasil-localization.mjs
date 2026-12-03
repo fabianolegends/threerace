@@ -33,7 +33,7 @@ const stableFields = new Set(["id", "icon", "dateTime", "startDate", "endDate", 
 // else must receive a translation, making future missing entries fail this check.
 const sharedNames = ["SÃO FRANCISCO DE PAULA · RIO GRANDE DO SUL", "São Francisco de Paula · Rio Grande do Sul", "Ultra", "Sport", "Master A1", "Master A2", "Master B1", "Master B2", "Master C1", "Master C2", "Master D", "Master A", "Master B", "Master C"];
 const unchangedAllowed = {
-  es: new Set([...sharedNames, "Centro de Eventos de São Francisco de Paula", "02 — 04 DE ABRIL · 2027", "Sábado, 3 de abril", "Domingo, 4 de abril", "Sub-23", "Sub-30", "Open masculina", "E-bike individual", "E-bike masculina", "Lote 2", "Lote 3", "Camiseta casual", "Placa personalizada", "Placa personalizada.", "Jersey de ciclismo.", "Ultra · Etapa de XCC", "SÁBADO · 03 DE ABRIL", "DOMINGO · 04 DE ABRIL", "CENTRO DE EVENTOS · SÃO FRANCISCO DE PAULA"]),
+  es: new Set([...sharedNames, "Centro de Eventos de São Francisco de Paula", "02 — 04 DE ABRIL · 2027", "Sábado, 3 de abril", "Domingo, 4 de abril", "Sub-23", "Sub-30", "Open masculina", "E-bike individual", "E-bike masculina", "Lote Promo", "Lote 2", "Lote 3", "Camiseta casual", "Placa personalizada", "Placa personalizada.", "Jersey de ciclismo.", "Ultra · Etapa de XCC", "SÁBADO · 03 DE ABRIL", "DOMINGO · 04 DE ABRIL", "CENTRO DE EVENTOS · SÃO FRANCISCO DE PAULA"]),
   en: new Set([...sharedNames, "Stage 1", "Stage 2", "Bike wash", "Bike wash."]),
 };
 const numerals = (text) => [...text.replace(/\b(\d{1,2}):00\b/g, "$1").matchAll(/\d+(?:[.,]\d+)?/g)].map(([number]) => Number(number.replace(",", ".")));

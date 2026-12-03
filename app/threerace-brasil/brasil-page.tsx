@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import KitCollection from "./kit-collection";
@@ -37,16 +37,39 @@ function RaceMetricIcon({ kind }: { kind: "distance" | "ascent" }) {
 function PricesTable({ locale }: { locale: SiteLanguage }) {
   const t = brasilPageCopy(locale);
   const { registrationPrices, registrationNotice, registrationBenefits, jerseyOption } = getBrasilContent(locale);
+  const [today, setToday] = useState("");
+  useEffect(() => {
+    const calendar = new Intl.DateTimeFormat("sv-SE", { timeZone: "America/Sao_Paulo" });
+    let timer: number;
+    function refresh() {
+      window.clearTimeout(timer);
+      const now = Date.now();
+      const date = calendar.format(now);
+      setToday(date);
+      const nextMidnight = Date.parse(`${date}T00:00:00-03:00`) + 86_400_000;
+      timer = window.setTimeout(refresh, nextMidnight - now);
+    }
+    refresh();
+    document.addEventListener("visibilitychange", refresh);
+    return () => {
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", refresh);
+    };
+  }, []);
+
   return <div className="brasil-panel-extra">
     <div className="brasil-table-scroll" role="region" aria-label={t("Valores das inscrições")} tabIndex={0}>
       <table className="brasil-data-table brasil-price-table">
         <caption>{t("Inscrição por atleta, sem a jersey opcional. Confira os valores vigentes abaixo.")}</caption>
         <thead><tr><th scope="col">{t("Modalidade e lote")}</th><th scope="col">{t("Período ou limite")}</th><th scope="col">{t("Valor")}</th></tr></thead>
-        <tbody>{registrationPrices.map((price) => <tr key={`${price.format}-${price.lot}`} className={price.active ? "brasil-price-current" : undefined}>
-          <th scope="row"><strong>{price.format}</strong><span>{price.lot}</span>{price.active ? <span className="brasil-price-current-badge">{t("LOTE VIGENTE")}</span> : null}</th>
-          <td className="brasil-price-period"><time dateTime={price.startDate}>{lotDate(price.startDate)}</time>{t(" a ")}<time dateTime={price.endDate}>{lotDate(price.endDate)}</time><span>{t("ou")} {price.vacancies} {t("vagas")}</span></td>
-          <td className="brasil-price-amount">{currency(price.price, locale)}</td>
-        </tr>)}</tbody>
+        <tbody>{registrationPrices.map((price) => {
+          const active = price.startDate <= today && today <= price.endDate;
+          return <tr key={`${price.format}-${price.lot}`} className={active ? "brasil-price-current" : undefined}>
+            <th scope="row"><strong>{price.format}</strong><span>{price.lot}</span>{active ? <span className="brasil-price-current-badge">{t("LOTE VIGENTE")}</span> : null}</th>
+            <td className="brasil-price-period"><time dateTime={price.startDate}>{lotDate(price.startDate)}</time>{t(" a ")}<time dateTime={price.endDate}>{lotDate(price.endDate)}</time><span>{t("ou")} {price.vacancies} {t("vagas")}</span></td>
+            <td className="brasil-price-amount">{currency(price.price, locale)}</td>
+          </tr>;
+        })}</tbody>
       </table>
     </div>
     <p className="brasil-content-note">{registrationNotice}</p>
