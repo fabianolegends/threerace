@@ -2,7 +2,7 @@ import type { SiteLanguage } from "../site-language";
 import { componentText } from "./components-i18n";
 import { getBrasilContent } from "./content-i18n";
 
-const regulationPath = "/brasil-2027/regulamento-threerace-2027-revisao-08.pdf";
+const regulationPath = "/brasil-2027/regulamento-threerace-2027-revisao-09.pdf";
 
 export function RegulationDocument({ locale = "pt" }: { locale?: SiteLanguage }) {
   const t = componentText(locale);
@@ -12,11 +12,11 @@ export function RegulationDocument({ locale = "pt" }: { locale?: SiteLanguage })
       <div className="brasil-regulation-details">
         <span className="brasil-resource-label">{t("PDF EM REVISÃO · 15 PÁGINAS")}</span>
         <h5>{t("Regulamento Threerace Brasil 2027")}</h5>
-        <p>{t("Revisão 08 · 22 de setembro de 2026")}</p>
+        <p>{t("Revisão 09 · 9 de dezembro de 2026")}</p>
         {locale !== "pt" && <p lang={locale}>{locale === "es" ? "Documento original en portugués." : "Original document in Portuguese."}</p>}
         <div className="brasil-resource-actions">
           <a className="button button-dark" href={regulationPath} target="_blank" rel="noreferrer">{t("VISUALIZAR REGULAMENTO")} <span aria-hidden="true">↗</span></a>
-          <a className="brasil-resource-download" href={regulationPath} download="regulamento-threerace-2027-revisao-08.pdf">{t("BAIXAR PDF")} <span aria-hidden="true">↓</span></a>
+          <a className="brasil-resource-download" href={regulationPath} download="regulamento-threerace-2027-revisao-09.pdf">{t("BAIXAR PDF")} <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </div>

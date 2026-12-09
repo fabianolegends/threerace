@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [{ source: "/brasil-2027/regulamento-threerace-2027-revisao-08.pdf", destination: "/brasil-2027/regulamento-threerace-2027-revisao-09.pdf", permanent: false }];
+  },
   async headers() {
     const internalHeaders = [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive, noimageindex" }];
     return [

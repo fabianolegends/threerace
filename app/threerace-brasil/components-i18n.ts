@@ -10,7 +10,7 @@ const translations = {
   "Regulamento Threerace Brasil 2027 · Revisão 06 de 21/09/2026 · Itens 2 e 4.": ["Reglamento Threerace Brasil 2027 · Revisión 06 del 21/09/2026 · Apartados 2 y 4.", "Threerace Brasil 2027 regulations · Revision 06 of 21/09/2026 · Sections 2 and 4."],
   "PDF EM REVISÃO · 15 PÁGINAS": ["PDF EN REVISIÓN · 15 PÁGINAS", "PDF UNDER REVIEW · 15 PAGES"],
   "Regulamento Threerace Brasil 2027": ["Reglamento Threerace Brasil 2027", "Threerace Brasil 2027 regulations"],
-  "Revisão 08 · 22 de setembro de 2026": ["Revisión 08 · 22 de septiembre de 2026", "Revision 08 · September 22, 2026"],
+  "Revisão 09 · 9 de dezembro de 2026": ["Revisión 09 · 9 de diciembre de 2026", "Revision 09 · December 9, 2026"],
   "VISUALIZAR REGULAMENTO": ["VER REGLAMENTO", "VIEW REGULATIONS"],
   "BAIXAR PDF": ["DESCARGAR PDF", "DOWNLOAD PDF"],
   "Revisão da equipe:": ["Revisión del equipo:", "Team review:"],
