@@ -8,6 +8,29 @@ import { brasilPath } from "./threerace-brasil/localization";
 import { brasilEvent, brasilRegistrationUrl } from "./threerace-brasil/content";
 import { SiteMusicControl } from "./components/site-music-player";
 
+const annualPartners = [
+  [
+    "100%",
+    "https://www.100percent.com/pages/shop-cycling",
+    "100percent.svg"
+  ],
+  [
+    "Sidi",
+    "https://sidi.com/en",
+    "sidi.png"
+  ],
+  [
+    "Specialized",
+    "https://www.specialized.com/br/pt",
+    "specialized.svg"
+  ],
+  [
+    "WindFit",
+    "https://www.windfit.com.br/",
+    "windfit.png"
+  ]
+] as const;
+
 const logo = "/tr3-logo-display.webp";
 const azimutMenuLogo = "/azimut-extremo-logo-white.svg";
 const legendsLogo = "/legends-logo-card.webp";
@@ -467,6 +490,17 @@ export default function Home() {
               <i>↗</i>
             </a>
           ))}
+        </div>
+      </section>
+
+      <section className="annual-partners" id="parceiros" aria-labelledby="annual-partners-title">
+        <style>{`.annual-partners{background:#eee5d5;color:#23201c;padding:clamp(46px,7vw,92px) 0;scroll-margin-top:96px}.annual-partners .annual-partners-title{font-size:clamp(1.9rem,5vw,3.65rem);font-weight:800;line-height:1;text-transform:uppercase;margin:0 0 1.35rem}.annual-partners .annual-partners-year{color:#8b452e;font-size:.82rem;letter-spacing:.15em;font-weight:700;margin:0 0 .6rem}.annual-partners ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;list-style:none;margin:0;padding:1rem 0 0;border-top:1px solid #c7b6a4}.annual-partners a{min-width:0;box-sizing:border-box;min-height:106px;padding:1rem;display:grid;place-items:center;background:#f8f4e9;border:1px solid #dfd7c8}.annual-partners a:focus-visible{outline:3px solid #8b452e;outline-offset:3px}.annual-partners img{display:block;max-width:100%;width:auto;height:auto;max-height:62px;object-fit:contain}@media(max-width:620px){.annual-partners ul{grid-template-columns:repeat(2,minmax(0,1fr))}}`}</style>
+        <div className="section-frame">
+          <p className="annual-partners-year">THREERACE SPORTS · 2027</p>
+          <h2 className="annual-partners-title" id="annual-partners-title">{{ pt: "Parceiros do ano", es: "Marcas aliadas del año", en: "Partners of the year" }[language]}</h2>
+          <ul>
+            {annualPartners.map(([name, href, logo]) => <li key={name}><a href={href} target="_blank" rel="noopener noreferrer"><img src={`/patrocinadores-2027/${logo}`} alt={name} loading="lazy" /></a></li>)}
+          </ul>
         </div>
       </section>
 

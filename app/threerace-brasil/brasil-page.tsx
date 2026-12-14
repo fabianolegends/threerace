@@ -147,7 +147,7 @@ const seasonPartnerCopy: Record<SiteLanguage, readonly string[]> = {
 
 const seasonPartnerGroups: { label: 2 | 3 | 4 | 5; brands: { name: string; href?: string; logo?: string }[] }[] = [
   { label: 2, brands: [{ name: "Threerace Sports", href: "/", logo: "/tr3-logo-display.webp" }] },
-  { label: 3, brands: [{ name: "Prefeitura Municipal de São Francisco de Paula", href: "https://www.saofranciscodepaula.rs.gov.br/portal/", logo: "/brasil-2027/prefeitura-sao-francisco-de-paula-oficial.png" }] },
+  { label: 3, brands: [{"name":"100%","href":"https://www.100percent.com/pages/shop-cycling","logo":"/patrocinadores-2027/100percent.svg"},{"name":"Sidi","href":"https://sidi.com/en","logo":"/patrocinadores-2027/sidi.png"},{"name":"Prefeitura Municipal de São Francisco de Paula","href":"https://www.saofranciscodepaula.rs.gov.br/portal/","logo":"/brasil-2027/prefeitura-sao-francisco-de-paula-oficial.png"},{"name":"WindFit","href":"https://www.windfit.com.br/","logo":"/patrocinadores-2027/windfit.png"}] },
   { label: 4, brands: [] },
   { label: 5, brands: [] },
 ];
