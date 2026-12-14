@@ -36,7 +36,6 @@ function RaceMetricIcon({ kind }: { kind: "distance" | "ascent" }) {
 
 function PricesTable({ locale }: { locale: SiteLanguage }) {
   const t = brasilPageCopy(locale);
-  const partnerLabels = seasonPartnerCopy[locale];
   const { registrationPrices, registrationNotice, registrationBenefits, jerseyOption } = getBrasilContent(locale);
   const [today, setToday] = useState("");
   useEffect(() => {
@@ -155,6 +154,7 @@ const seasonPartnerGroups: { label: 2 | 3 | 4 | 5; brands: { name: string; href?
 
 export default function BrasilPage({ locale = "pt" }: { locale?: SiteLanguage }) {
   const t = brasilPageCopy(locale);
+  const partnerLabels = seasonPartnerCopy[locale];
   const { brasilEvent, information, raceFormats, courseNotice, expo, faqs } = getBrasilContent(locale);
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = useCallback(() => setMenuOpen(false), []);
