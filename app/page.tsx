@@ -494,7 +494,17 @@ export default function Home() {
       </section>
 
       <section className="annual-partners" id="parceiros" aria-labelledby="annual-partners-title">
-        <style>{`.annual-partners{background:#eee5d5;color:#23201c;padding:clamp(46px,7vw,92px) 0;scroll-margin-top:96px}.annual-partners .annual-partners-title{font-size:clamp(1.9rem,5vw,3.65rem);font-weight:800;line-height:1;text-transform:uppercase;margin:0 0 1.35rem}.annual-partners .annual-partners-year{color:#8b452e;font-size:.82rem;letter-spacing:.15em;font-weight:700;margin:0 0 .6rem}.annual-partners ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;list-style:none;margin:0;padding:1rem 0 0;border-top:1px solid #c7b6a4}.annual-partners a{min-width:0;box-sizing:border-box;min-height:106px;padding:1rem;display:grid;place-items:center;background:#f8f4e9;border:1px solid #dfd7c8}.annual-partners a:focus-visible{outline:3px solid #8b452e;outline-offset:3px}.annual-partners img{display:block;max-width:100%;width:auto;height:auto;max-height:62px;object-fit:contain}@media(max-width:620px){.annual-partners ul{grid-template-columns:repeat(2,minmax(0,1fr))}}`}</style>
+        <style>{`.annual-partners{background:#eee5d5;color:#23201c;padding:58px 0 62px;scroll-margin-top:96px;text-align:center}
+.annual-partners .annual-partners-title{font-size:clamp(1.9rem,4vw,3.35rem);font-weight:800;line-height:1;text-transform:uppercase;margin:0 0 24px}
+.annual-partners .annual-partners-year{color:#8b452e;font-size:.84rem;letter-spacing:.1em;font-weight:700;margin:0 0 12px}
+.annual-partners ul{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 30px;list-style:none;margin:0 auto;padding:0;width:min(920px,100%)}
+.annual-partners li{flex:0 1 156px;min-width:0}
+.annual-partners a{display:grid;place-items:center;min-height:76px;padding:0 8px}
+.annual-partners a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.annual-partners img{display:block;width:100%;height:auto;max-height:76px;object-fit:contain;filter:brightness(0)}
+.annual-partners img[src$="/100percent.svg"]{max-width:104px}
+@media(max-width:768px){.annual-partners img{max-height:48px}.annual-partners a{min-height:58px}}
+@media(max-width:560px){.annual-partners{padding:44px 0 48px}.annual-partners ul{gap:12px 18px}.annual-partners li{flex-basis:calc((100% - 18px)/2);max-width:140px}.annual-partners img{max-height:38px}.annual-partners img[src$="/100percent.svg"]{max-width:76px}}`}</style>
         <div className="section-frame">
           <p className="annual-partners-year">THREERACE SPORTS · 2027</p>
           <h2 className="annual-partners-title" id="annual-partners-title">{{ pt: "Parceiros do ano", es: "Marcas aliadas del año", en: "Partners of the year" }[language]}</h2>
