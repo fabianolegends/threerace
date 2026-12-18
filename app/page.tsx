@@ -61,12 +61,11 @@ const homeCopy = {
     countdown: ["DIAS", "HORAS", "MIN"], sharedBy: "Organização compartilhada por Threerace Sports e Azimut Extremo",
     ecosystem: "ECOSSISTEMA THREERACE", calendar: ["UM CALENDÁRIO.", "DIFERENTES TERRITÓRIOS."],
     calendarText: "Projetos com identidades próprias, unidos pela mesma forma de criar esporte, comunidade e experiência.",
-    eventStatus: ["INSCRIÇÕES ENCERRADAS", "INSCRIÇÕES ENCERRADAS", "INSCRIÇÕES ABERTAS", "INSCRIÇÕES ABERTAS"],
-    eventDates: ["30 OUT — 01 NOV · 2026", "31 OUT — 01 NOV · 2026", "29 ABR — 02 MAI · 2027", "02 — 04 ABR · 2027"],
-    eventPlaces: ["Rocha + La Paloma · Uruguai", "Rocha + La Paloma · Uruguai", "Serra Gaúcha · Brasil", "São Francisco de Paula · Brasil"],
+    eventStatus: ["INSCRIÇÕES EM BREVE", "INSCRIÇÕES ABERTAS", "INSCRIÇÕES ABERTAS"],
+    eventDates: ["2027", "29 ABR — 02 MAI · 2027", "02 — 04 ABR · 2027"],
+    eventPlaces: ["Rocha + La Paloma · Uruguai", "Serra Gaúcha · Brasil", "São Francisco de Paula · Brasil"],
     eventTexts: [
       "Três dias de mountain bike entre estradas rurais, natureza e o Atlântico uruguaio.",
-      "Duas etapas e 183 quilômetros para descobrir o Uruguai por caminhos que só o gravel conecta.",
       "Uma travessia por quatro destinos, criada para transformar o gravel em uma jornada pelo território.",
       "A edição de 10 anos retorna a São Francisco de Paula com Ultra em três dias e Sport em dois dias.",
     ],
@@ -101,12 +100,11 @@ const homeCopy = {
     countdown: ["DÍAS", "HORAS", "MIN"], sharedBy: "Organización compartida por Threerace Sports y Azimut Extremo",
     ecosystem: "ECOSISTEMA THREERACE", calendar: ["UN CALENDARIO.", "DIFERENTES TERRITORIOS."],
     calendarText: "Proyectos con identidades propias, unidos por una misma forma de crear deporte, comunidad y experiencia.",
-    eventStatus: ["INSCRIPCIONES CERRADAS", "INSCRIPCIONES CERRADAS", "INSCRIPCIONES ABIERTAS", "INSCRIPCIONES ABIERTAS"],
-    eventDates: ["30 OCT — 01 NOV · 2026", "31 OCT — 01 NOV · 2026", "29 ABR — 02 MAY · 2027", "02 — 04 ABR · 2027"],
-    eventPlaces: ["Rocha + La Paloma · Uruguay", "Rocha + La Paloma · Uruguay", "Serra Gaúcha · Brasil", "São Francisco de Paula · Brasil"],
+    eventStatus: ["INSCRIPCIONES PRÓXIMAMENTE", "INSCRIPCIONES ABIERTAS", "INSCRIPCIONES ABIERTAS"],
+    eventDates: ["2027", "29 ABR — 02 MAY · 2027", "02 — 04 ABR · 2027"],
+    eventPlaces: ["Rocha + La Paloma · Uruguay", "Serra Gaúcha · Brasil", "São Francisco de Paula · Brasil"],
     eventTexts: [
       "Tres días de mountain bike entre caminos rurales, naturaleza y el Atlántico uruguayo.",
-      "Dos etapas y 183 kilómetros para descubrir Uruguay por caminos que solo el gravel conecta.",
       "Una travesía por cuatro destinos, creada para transformar el gravel en un viaje por el territorio.",
       "La edición de 10 años vuelve a São Francisco de Paula con Ultra en tres días y Sport en dos días.",
     ],
@@ -141,12 +139,11 @@ const homeCopy = {
     countdown: ["DAYS", "HOURS", "MIN"], sharedBy: "Jointly organized by Threerace Sports and Azimut Extremo",
     ecosystem: "THREERACE ECOSYSTEM", calendar: ["ONE CALENDAR.", "DIFFERENT TERRITORIES."],
     calendarText: "Projects with their own identities, united by the same way of creating sport, community and experience.",
-    eventStatus: ["REGISTRATION CLOSED", "REGISTRATION CLOSED", "REGISTRATION OPEN", "REGISTRATION OPEN"],
-    eventDates: ["30 OCT — 01 NOV · 2026", "31 OCT — 01 NOV · 2026", "29 APR — 02 MAY · 2027", "02 — 04 APR · 2027"],
-    eventPlaces: ["Rocha + La Paloma · Uruguay", "Rocha + La Paloma · Uruguay", "Serra Gaúcha · Brazil", "São Francisco de Paula · Brazil"],
+    eventStatus: ["REGISTRATION COMING SOON", "REGISTRATION OPEN", "REGISTRATION OPEN"],
+    eventDates: ["2027", "29 APR — 02 MAY · 2027", "02 — 04 APR · 2027"],
+    eventPlaces: ["Rocha + La Paloma · Uruguay", "Serra Gaúcha · Brazil", "São Francisco de Paula · Brazil"],
     eventTexts: [
       "Three days of mountain biking through rural roads, nature and Uruguay's Atlantic coast.",
-      "Two stages and 183 kilometers to discover Uruguay along roads only gravel can connect.",
       "A journey through four destinations, created to turn gravel into an experience across the territory.",
       "The 10-year edition returns to São Francisco de Paula with Ultra over three days and Sport over two days.",
     ],
@@ -186,30 +183,15 @@ const events = [
     n: "01",
     name: "Threerace Bike Ultramarathon Uruguay",
     place: "Rocha + La Paloma · Uruguay",
-    date: "30 OUT — 01 NOV · 2026",
+    date: "2027",
     sport: "MTB STAGE RACE",
-    status: "INSCRIÇÕES ENCERRADAS",
+    status: "INSCRIÇÕES EM BREVE",
     text: "Três dias de mountain bike entre estradas rurais, natureza e o Atlântico uruguaio.",
     href: "/threerace-uruguay",
-    img: "/event-threerace-uruguay-card.webp",
+    img: "/event-threerace-uruguay-2027.webp",
     width: 960,
-    height: 640,
-    position: "50% 44%",
-    shared: true,
-  },
-  {
-    n: "02",
-    name: "Gravel Experience Uruguay",
-    place: "Rocha + La Paloma · Uruguay",
-    date: "31 OUT — 01 NOV · 2026",
-    sport: "GRAVEL STAGE RACE",
-    status: "INSCRIÇÕES ENCERRADAS",
-    text: "Duas etapas e 183 quilômetros para descobrir o Uruguai por caminhos que só o gravel conecta.",
-    href: "/gravel-experience-uruguay",
-    img: "/gravel-experience-card.webp",
-    width: 960,
-    height: 540,
-    position: "78% center",
+    height: 1430,
+    position: "left top",
     shared: true,
   },
   {
@@ -440,13 +422,13 @@ export default function Home() {
                   <div className="next-event-organizers-mobile" aria-hidden="true">
                     <img src={legendsLogo} width="96" height="137" alt="" />
                   </div>
-                  <div className="next-event-meta"><span>{t.eventDates[2]}</span><span>{t.eventPlaces[2]}</span></div>
+                  <div className="next-event-meta"><span>{t.eventDates[1]}</span><span>{t.eventPlaces[1]}</span></div>
                 </div>
               </div>
               <div className="next-event-organizers" aria-label="Legends Bike Race">
                 <img src={legendsLogo} width="96" height="137" alt="Legends Bike Race" />
               </div>
-              <div className="next-countdown" aria-label={t.eventDates[2]}>
+              <div className="next-countdown" aria-label={t.eventDates[1]}>
                 <div><b>{legendsCountdown.days}</b><span>{t.countdown[0]}</span></div>
                 <div><b>{String(legendsCountdown.hours).padStart(2, "0")}</b><span>{t.countdown[1]}</span></div>
                 <div><b>{String(legendsCountdown.minutes).padStart(2, "0")}</b><span>{t.countdown[2]}</span></div>
@@ -468,7 +450,7 @@ export default function Home() {
         <div className="event-directory">
           {localizedEvents.map((event, index) => (
             <a
-              className="directory-card"
+              className={event.href === "/threerace-uruguay" ? "directory-card directory-card--uruguay" : "directory-card"}
               href={event.href}
               target={event.external ? "_blank" : undefined}
               rel={event.external ? "noopener noreferrer" : undefined}
