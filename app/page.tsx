@@ -63,7 +63,7 @@ const homeCopy = {
     calendarText: "Projetos com identidades próprias, unidos pela mesma forma de criar esporte, comunidade e experiência.",
     eventStatus: ["INSCRIÇÕES EM BREVE", "INSCRIÇÕES ABERTAS", "INSCRIÇÕES ABERTAS"],
     eventDates: ["2027", "29 ABR — 02 MAI · 2027", "02 — 04 ABR · 2027"],
-    eventPlaces: ["Rocha + La Paloma · Uruguai", "Serra Gaúcha · Brasil", "São Francisco de Paula · Brasil"],
+    eventPlaces: ["Uruguay", "Serra Gaúcha · Brasil", "São Francisco de Paula · Brasil"],
     eventTexts: [
       "Três dias de mountain bike entre estradas rurais, natureza e o Atlântico uruguaio.",
       "Uma travessia por quatro destinos, criada para transformar o gravel em uma jornada pelo território.",
@@ -102,7 +102,7 @@ const homeCopy = {
     calendarText: "Proyectos con identidades propias, unidos por una misma forma de crear deporte, comunidad y experiencia.",
     eventStatus: ["INSCRIPCIONES PRÓXIMAMENTE", "INSCRIPCIONES ABIERTAS", "INSCRIPCIONES ABIERTAS"],
     eventDates: ["2027", "29 ABR — 02 MAY · 2027", "02 — 04 ABR · 2027"],
-    eventPlaces: ["Rocha + La Paloma · Uruguay", "Serra Gaúcha · Brasil", "São Francisco de Paula · Brasil"],
+    eventPlaces: ["Uruguay", "Serra Gaúcha · Brasil", "São Francisco de Paula · Brasil"],
     eventTexts: [
       "Tres días de mountain bike entre caminos rurales, naturaleza y el Atlántico uruguayo.",
       "Una travesía por cuatro destinos, creada para transformar el gravel en un viaje por el territorio.",
@@ -141,7 +141,7 @@ const homeCopy = {
     calendarText: "Projects with their own identities, united by the same way of creating sport, community and experience.",
     eventStatus: ["REGISTRATION COMING SOON", "REGISTRATION OPEN", "REGISTRATION OPEN"],
     eventDates: ["2027", "29 APR — 02 MAY · 2027", "02 — 04 APR · 2027"],
-    eventPlaces: ["Rocha + La Paloma · Uruguay", "Serra Gaúcha · Brazil", "São Francisco de Paula · Brazil"],
+    eventPlaces: ["Uruguay", "Serra Gaúcha · Brazil", "São Francisco de Paula · Brazil"],
     eventTexts: [
       "Three days of mountain biking through rural roads, nature and Uruguay's Atlantic coast.",
       "A journey through four destinations, created to turn gravel into an experience across the territory.",
@@ -182,7 +182,7 @@ const events = [
   {
     n: "01",
     name: "Threerace Bike Ultramarathon Uruguay",
-    place: "Rocha + La Paloma · Uruguay",
+    place: "Uruguay",
     date: "2027",
     sport: "MTB STAGE RACE",
     status: "INSCRIÇÕES EM BREVE",

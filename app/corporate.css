@@ -1507,7 +1507,7 @@ body.save-date-open{overflow:hidden}
   }
 }
 
-/* Keep the Uruguay photo credit clear and center the last card in the two-column layout. */
-.directory-card--uruguay>img{transform-origin:left top}
-.directory-card--uruguay .directory-number{position:absolute;top:52px;right:16px}
+/* Frame the Uruguay photo below its top margin without changing the original. */
+.directory-card--uruguay{container-type:inline-size}
+.directory-card--uruguay>img{--photo-offset:max(13%,18cqw);top:calc(0px - var(--photo-offset));height:calc(100% + var(--photo-offset));transform-origin:left top}
 @media (min-width:581px) and (max-width:1100px){.event-directory>.directory-card:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 10px)/2);justify-self:center}}
