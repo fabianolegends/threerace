@@ -12,22 +12,27 @@ const annualPartners = [
   [
     "100%",
     "https://www.100percent.com/pages/shop-cycling",
-    "100percent.svg"
+    "100percent-home.webp"
   ],
   [
     "Sidi",
     "https://sidi.com/en",
-    "sidi.png"
+    "sidi-home.svg"
   ],
   [
-    "Specialized",
-    "https://www.specialized.com/br/pt",
-    "specialized.svg"
+    "Draisiana",
+    "https://www.draisiana.com/",
+    "draisiana.webp"
   ],
   [
     "WindFit",
     "https://www.windfit.com.br/",
     "windfit.png"
+  ],
+  [
+    "FGC",
+    "https://www.fgc.com.br/",
+    "fgc.webp"
   ]
 ] as const;
 
@@ -495,19 +500,20 @@ export default function Home() {
 
       <section className="annual-partners" id="parceiros" aria-labelledby="annual-partners-title">
         <style>{`.annual-partners{background:#eee5d5;color:#23201c;padding:58px 0 62px;scroll-margin-top:96px;text-align:center}
-.annual-partners .annual-partners-title{font-size:clamp(1.9rem,4vw,3.35rem);font-weight:800;line-height:1;text-transform:uppercase;margin:0 0 24px}
+.annual-partners .annual-partners-title{font-size:clamp(1.3rem,2.7vw,2.25rem);font-weight:750;line-height:1.16;letter-spacing:-.025em;margin:0 0 24px}
 .annual-partners .annual-partners-year{color:#8b452e;font-size:.84rem;letter-spacing:.1em;font-weight:700;margin:0 0 12px}
-.annual-partners ul{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 30px;list-style:none;margin:0 auto;padding:0;width:min(920px,100%)}
-.annual-partners li{flex:0 1 156px;min-width:0}
+.annual-partners ul{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px clamp(12px,3vw,30px);list-style:none;margin:0 auto;padding:0;width:min(920px,100%)}
+.annual-partners li{flex:1 1 0;max-width:156px;min-width:0}
 .annual-partners a{display:grid;place-items:center;min-height:76px;padding:0 8px}
 .annual-partners a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
-.annual-partners img{display:block;width:100%;height:auto;max-height:76px;object-fit:contain;filter:brightness(0)}
-.annual-partners img[src$="/100percent.svg"]{max-width:104px}
-@media(max-width:768px){.annual-partners img{max-height:48px}.annual-partners a{min-height:58px}}
-@media(max-width:560px){.annual-partners{padding:44px 0 48px}.annual-partners ul{gap:12px 18px}.annual-partners li{flex-basis:calc((100% - 18px)/2);max-width:140px}.annual-partners img{max-height:38px}.annual-partners img[src$="/100percent.svg"]{max-width:76px}}`}</style>
+.annual-partners img{display:block;width:auto;max-width:100%;height:auto;max-height:64px;object-fit:contain;filter:brightness(0)}
+.annual-partners img[src$="/100percent-home.webp"]{width:104px}
+.annual-partners img[src$="/sidi-home.svg"]{width:128px}
+.annual-partners img[src$="/windfit.png"]{width:138px}
+@media(max-width:640px){.annual-partners{padding:44px 0 48px}.annual-partners ul{gap:10px 14px}.annual-partners li{flex:0 1 calc((100% - 28px)/3);max-width:132px}.annual-partners a{min-height:60px}.annual-partners img{max-height:48px}}`}</style>
         <div className="section-frame">
           <p className="annual-partners-year">THREERACE SPORTS · 2027</p>
-          <h2 className="annual-partners-title" id="annual-partners-title">{{ pt: "Parceiros do ano", es: "Marcas aliadas del año", en: "Partners of the year" }[language]}</h2>
+          <h2 className="annual-partners-title" id="annual-partners-title">{{ pt: "Quem estará com a gente em 2027", es: "Quiénes nos acompañarán en 2027", en: "Who’s joining us in 2027" }[language]}</h2>
           <ul>
             {annualPartners.map(([name, href, logo]) => <li key={name}><a href={href} target="_blank" rel="noopener noreferrer"><img src={`/patrocinadores-2027/${logo}`} alt={name} loading="lazy" /></a></li>)}
           </ul>
