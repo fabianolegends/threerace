@@ -279,7 +279,7 @@ const timeline = [
   { year: "2023", events: ["TR3 São Francisco de Paula", "TR3 Garopaba", "São Chico Adventure Festival"] },
   { year: "2024", events: ["TR3 Garopaba", "Legends Bike Race Laguna", "Legends Bike Race Torres", "São Chico Adventure Festival"] },
   { year: "2025", events: ["TR3 Garopaba", "Legends Bike Race Laguna", "Legends Bike Race Campos de Cima da Serra"] },
-  { year: "2026", events: ["TR3 São Francisco de Paula"] },
+  { year: "2026", events: ["TR3 São Francisco de Paula", "TR3 Uruguai", "Gravel Experience Uruguay"] },
 ];
 
 function useCountdown(targetDate: string) {
